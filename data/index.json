@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Project meeting",
+    "description": "This is a note describing the minutes of meeting",
+    "contentFile": "note1.json",
+    "tags": [
+      "work",
+      "meeting"
+    ],
+    "isPinned": false,
+    "isArchived": false
+  },
+  {
+    "id": 2,
+    "title": "heyyy",
+    "description": "Checking",
+    "contentFile": "note2.json",
+    "tags": [
+      "check",
+      "postman"
+    ],
+    "isPinned": true,
+    "isArchived": false
+  },
+  {
+    "id": 3,
+    "title": "Shopping list",
+    "description": "Buy groceries, notebooks and a new laptop charger",
+    "contentFile": "note3.json",
+    "tags": [
+      "personal",
+      "shopping"
+    ],
+    "isPinned": false,
+    "isArchived": true
+  }
+]
